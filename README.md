@@ -1,16 +1,38 @@
-# voice_craft
+# 🗣️ Voice-Craft
 
-A new Flutter project.
+**AI-Powered Lip Reading & Visual Speech Recognition App**
 
-## Getting Started
+Voice-Craft is a cross-platform mobile and desktop application built with **Flutter** that translates silent video and lip movements into readable text. Designed to bridge communication gaps, the app leverages computer vision and deep learning to assist individuals with hearing or speech impairments, as well as enable transcription in noisy environments.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Key Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* **Real-Time Lip Reading:** Captures lip movements via the device camera or uploaded video files and converts them into accurate text.
+* **Multi-Module Architecture:** *(Customize based on your modules, e.g., Silent Video-to-Text, Voice/Audio Detection, Emotion Recognition)*
+* **Firebase Integration:** Supports cloud authentication, data storage, and seamless backend connectivity (`firebase.json` configured).
+* **Cross-Platform Support:** Built with Flutter to run smoothly across Android, iOS, Web, and Desktop.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend Framework:** [Flutter](https://flutter.dev/) & [Dart](https://dart.dev/) (78.2%)
+* **Native & Performance Layers:** C++ / CMake (17.0%), Kotlin, Swift
+* **Backend & Cloud:** Firebase
+* **AI / Machine Learning:** *[Add your model/framework here, e.g., TensorFlow Lite / MediaPipe / LipNet / Python Backend]*
+
+---
+
+## 📂 Project Structure
+
+```text
+Voice-Craft/
+├── android/          # Android native configuration
+├── ios/              # iOS native configuration
+├── lib/              # Core Flutter application code (UI, state management, services)
+├── asets/            # Static assets and media files
+├── fonts/            # Custom typography
+├── images/           # App icons and UI graphics
+├── firebase.json     # Firebase deployment and service configuration
+└── pubspec.yaml      # Flutter dependencies and package configuration
